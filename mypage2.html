@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> switch case background-color </title>
+    <style>
+        body { transition: backgroung-color 0.4s ease;
+            text-align: center;
+            margin-top: 100px;
+            font-family: Arial, sans-serif;
+
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            color: white
+        }
+
+        /*give each button its on color*/
+
+        .red {
+            background-color: red;
+        }
+        .purple {
+            background-color: purple;
+        }
+        .pink {
+            background-color: pink;
+        }
+        .yellow {
+            background-color: yellow;
+        }
+        .blue {
+            background-color: blue;
+        }
+
+    </style>
+
+</head>
+<body>
+    <h2>click a button to background-color </h2>
+    <button class="red" onclick="changeColor('red')">red</button>
+    <button class="purple" onclick="changeColor( 'purple')">purple</button>
+    <button class="pink" onclick="changeColor('pink')">pink</button>
+    <button class="yellow" onclick="changeColor('yellow')">yellow</button>
+    <button class="blue" onclick="changeColor('blue')">blue</button>
+
+    <script>
+        function changeColor(colorName){
+            switch (colorName){
+                case 'red':
+                    document.body.style.backgroundColor = 'red';
+                    break;
+
+                case 'purple':
+                    document.body.style.backgroundColor = 'purple';
+                    break;
+
+                case 'pink':
+                    document.body.style.backgroundColor = 'pink';
+                    break;
+
+                case 'yellow':
+                    document.body.style.backgroundColor = 'yellow';
+                    break;
+
+                case 'blue':
+                    document.body.style.backgroundColor = 'blue';
+                    break;
+
+                default:
+                    document.body.style.backgroundColor = 'white';
+
+            }
+        }
+    </script>
+</body>
+</html>
