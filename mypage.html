@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> </title>
+    <style>
+        body {
+            transition: background-color 8.5s ease;
+            text-align: center;
+            margin-top: 100px;
+            font-family: Arial, sans-serif;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+
+        }
+    </style>
+</head>
+
+<body>
+    <h2>change background-color</h2>
+    <button onclick="ChangeColor()"></button>
+</body>  
+
+<script>
+    let colorIndex = 0;
+    function ChangeColor(){
+    colorIndex++;
+    
+    switch(colorIndex){
+        case 1:
+            document.body.style.backgroundColor = "red";
+            break;
+
+        case 2 :
+            document.body.style.backgroundColor = "purpal";
+            break; 
+            
+         case 2 :
+            document.body.style.backgroundColor = "orange";
+            break;  
+            
+        case 4 :
+            document.body.style.backgroundColor = "pink";
+            break;    
+
+        case 5 :
+            document.body.style.backgroundColor = "yellow";
+            break;    
+
+        default:
+            document.body.style.backgroundColor = "white";
+            colorIndex = 0; //reset to start again
+    }
+    }
+</script>
+
+</html>
