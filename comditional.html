@@ -6,52 +6,47 @@
     <title>if and else</title>
 
     <style>
-        body {
-            text-align: center;
+        body{
             margin-top: 10px;
             font-family: Arial, sans-serif;
-
+            text-align: center;
         }
 
         input,
         button {
+            margin: 5px;
             padding: 10px;
             font-size: 15px;
-            margin: 5px;
-
         }
 
         #result {
-            margin-top: 20px;
             font-size: 20px;
+            margin-top: 20px;
             font-weight: bold;
         }
     </style>
 </head>
 <body>
-    <h1> check value even or odd </h1>
+    <h1>check value even or odd </h1>
+
     <input type="number" id="num" placeholder="enter number">
+
     <button onclick="checkNumber()">check</button>
     <br>
     <hr>
     <p id="result"></p>
 
-
-
     <script>
-        function checkNumber(){
-            let number = document.getElementById("num").value
-            if(number === ""){
-                document.getElementById("result").innerText="please inter a number";
+        function checkNumber() {
+            let number = document.getElementById ('num').value
+            if(number ==="") {
+                document.getElementById("result").innerText = ("please enter a number");
             }
-            else if(number % 2 === 0){
-                document.getElementById("result").innerText="the value is even";
-
+            else if(number % 2 == 0) {
+                document.getElementById("result").innerText = ("the value is even");
             }
-
-            else{
-                document.getElementById("result").innerText="the value is odd";
-
+            else {
+                document.getElementById("result").innerText = ("the value is odd");
             }
         }
     </script>

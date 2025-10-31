@@ -1,32 +1,10 @@
-let daynumber =6;
-let dayname;
+function result() {
+    let t = document.getElementById("num1").value;
 
-switch (daynumber) {
-    case 0:
-    dayname = "sunday";
-    break;
+    let f= document.getElementById("num2").value;
 
-    case 1:
-        dayname = "monday";
-        break;
+    let a= Number(t) + Number(f);
 
-    case 2:
-        daynamee = "tuesday";
-        break;
-        
-     case 3:
-        dayname = "wednesday";
-        break;
-        
-    case 4:
-        dayname = "tursday";
-        break;
-        
-    case 5:
-        dayname = "friday";
-        break;
-        
-    case 6:
-        dayname = "saturday"   
+    document.getElementById ("result").innerHTML =a;
+
 }
-     console.log("the day is",dayname)

@@ -1,36 +1,34 @@
-// switch case
+let daynumber = 0;
+let dayname;
 
-let day;
-let date = new Date().getDay();
-
-switch (date){
-    
+switch (daynumber){
     case 0:
-        date="sunday";
+        dayname = "sunday";
         break;
 
     case 1:
-        date="monday";
-        break;
-
-    case 2:
-        date="tuesday";
+        dayname = "monday";
         break;
         
+    case 2:
+        dayname = "tuesday";
+        break;
+
     case 3:
-        date="wednsesday";
+        dayname = "wednesday";
         break;
         
     case 4:
-        date="tursday";
+        dayname = "thursday";
         break;
         
     case 5:
-        date="friday";
-        break;
-        
+         dayname = "friday";
+         break;
+         
     case 6:
-        date="saterday";
-          
+        dayname = "saturday";
+        break;
+
 }
- console.log (day) 
+     console.log("the day is",dayname)
